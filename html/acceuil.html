@@ -1,342 +1,75 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-        <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-        <meta name="description" content="" />
-        <meta name="author" content="" />
-        <title>Portfolio - François OKOLO</title>
-        <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico" />
-        <!-- Font Awesome icons (free version)-->
-        <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
-        <!-- Google fonts-->
-        <link href="https://fonts.googleapis.com/css?family=Saira+Extra+Condensed:500,700" rel="stylesheet" type="text/css" />
-        <link href="https://fonts.googleapis.com/css?family=Muli:400,400i,800,800i" rel="stylesheet" type="text/css" />
-        <!-- Bootstrap CSS -->
-        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
-        <!-- Custom CSS -->
-        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
-
-        <title>Portfolio</title>
-        <link rel="stylesheet" href="./../css/acceuil.css">
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="François Okolo, technicien IT/OT à Montpellier : assistance technique et utilisateurs N2, connectivité d'équipements de laboratoire iLab, supervision d'infrastructure.">
+<title>Projets : François Okolo</title>
+<link rel="stylesheet" href="../css/moderne.css">
 </head>
 <body>
+<header class="topbar"><div class="topbar-in">
+<a class="brand" href="../index.html"><img src="../assets/img/photo.jpg" alt="Photo de François Okolo"><span>François Okolo<small>Technicien IT/OT, Montpellier</small></span></a>
+<nav><a href="../index.html">Accueil</a><a href="parcours.html">Parcours</a><a href="competences.html">Compétences</a><a href="acceuil.html" class=actif>Projets</a><a href="hobbies.html">Centres d'intérêt</a></nav>
+</div><div class="progress" aria-hidden="true"><span id="progressBar"></span></div></header>
+<main class="wrap">
 
-            <!-- Navigation compacte avec effet de scroll -->
-        <nav class="navbar navbar-expand-lg navbar-dark fixed-top navbar-custom" id="mainNav">
-            <div class="container-fluid">
-                <a class="navbar-brand-custom" href="../index.html">
-                    <img class="profile-img" src="../assets/img/photo.jpg" alt="François OKOLO" />
-                    <div class="brand-info">
-                        <div class="brand-name">
-                            François <span style="color: #ffc107;">OKOLO</span>
-                        </div>
-                        <div class="brand-title"></div> <!-- Rajouter un titre au porte folio-->
-                        <div class="brand-location">
-                            <i class="fas fa-map-marker-alt" style="margin-right: 3px;"></i>
-                            Montpellier, France
-                        </div>
-                    </div>
-                </a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="collapse navbar-collapse" id="navbarNav">
-                    <ul class="navbar-nav ms-auto d-flex flex-row">
-                        <li class="nav-item" href="../index.html">
-                            <a class="nav-link" href="../index.html" >Home</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link " href="../html/formation.html">Formation</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="../html/experience.html">Expérience</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="../html/competences.html">Compétences</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link active" href="./acceuil.html">Projets</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="./hobbies.html">Centre d'intérêt</a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </nav>
-    <div class="container">
-        <div class="header">
-            <h1 class="page-title" style="color:#fffabf">
-                <i class="bi bi-laptop" style="color:#FFD700; font-size:2rem; animation:bounce 1.5s infinite;"></i>
-Portfolio</h1>
-            <p>Transformation des données en insights métier</p>
-        </div>
-        
-        <div class="projects-grid">
-            <div class="project-card featured" onclick="window.location.href='match.html'">
-                <div class="project-content" href="./match.html">
-                    <div>
-                        <div class="project-header">
-                            <span class="project-icon">📊</span>
-                            <h4 class="project-title">Pipeline ETL Startups-Investisseurs</h4>
-                        </div>
-                        <p class="project-description">
-                                Analyse complète des relations entre 49 startups et 1761 investisseurs. 
-                                Pipeline ETL sécurisé pour optimiser le processus de matchmaking et identifier les goulots d'étranglement. 
-                                Architecture avec Python, SQLite et Power BI.
-                        </p>
-                    </div>
-                    <div class="project-tech">
-                        <span class="tech-badge">Python</span>
-                        <span class="tech-badge">SQLite</span>
-                        <span class="tech-badge">Power BI</span>
-                        <span class="tech-badge">ETL</span>
-                    </div>
-                </div>
-            </div>
-            <div class="project-card" onclick="window.location.href='café.html'">
-                <div class="project-content" href="./café.html">
-                        <div>
-                        <div class="project-header">
-                            <span class="project-icon">🏪</span>
-                            <h4  class="project-title">Analyse des ventes d'un distributeur de café</h4>
-                        </div>
-                                <p class="project-description">
-                                Pipeline et exploitation des données d'un distributeur de café, 
-                                afin d’identifier les tendances de consommation 
-                                et maximiser la rentabilité de chaque point de vente.
-                                </p>
-                        </div>
-                        <div class="project-tech">
-                                <span class="tech-badge">PostgreSQL</span>
-                                <span class="tech-badge">ETL</span>
-                                <span class="tech-badge">Python</span>
-                                <span class="tech-badge">Power BI</span>
-                    </div>
-                </div>
-            </div>
-            <div class="project-card" onclick="showComingSoonMessage()">
-                <div class="project-content">
-                    <div>
-                        <div class="project-header">
-                            <span class="project-icon">🌐</span>
-                            <h4 class="project-title">Pollution Dans le Sud de la france</h4>
-                        </div>
-                        <p class="project-description">
-                            A venir!
-                        </p>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="project-card" onclick="showComingSoonMessage()">
-                <div class="project-content">
-                    <div>
-                        <div class="project-header">
-                            <span class="project-icon">📈</span>
-                            <h4 class="project-title">Suivi des Non-Conformités dans les Études Cliniques</h4>
-                        </div>
-                        <p class="project-description">
-                            Dans le cadre d’études cliniques, une entreprise biomédicale consigne ses non-conformités... A venir!
-                        </p>
-                    </div>
-                    <div class="project-tech">
-                        <span class="tech-badge">Tableau</span>
-                        <span class="tech-badge">Python</span>
-                        <span class="tech-badge">REST API</span>
-                        <span class="tech-badge">Docker</span>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="project-card" onclick="showComingSoonMessage()">
-                <div class="project-content">
-                    <div>
-                        <div class="project-header">
-                            <span class="project-icon">🤖</span>
-                            <h3 class="project-title">Scrapping DATA Job</h3>
-                        </div>
-                        <p class="project-description">
-                            A venir!
-                        </p>
-                    </div>
-                    <div class="project-tech">
-                        <span class="tech-badge">scrapping</span>
-                        <span class="tech-badge">ETL</span>
-                        <span class="tech-badge">Visualisation</span>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="project-card" onclick="showComingSoonMessage()">
-                <div class="project-content">
-                    <div>
-                        <div class="project-header">
-                            <span class="project-icon">⚡</span>
-                            <h3 class="project-title">Streaming Data Pipeline</h3>
-                        </div>
-                        <p>A venir!</p>
-                    </div>
-                    
-                </div>
-            </div>
-        </div>
-    </div>
- <!-- JavaScript pour l'effet de scroll -->
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
-        <script>
-            // Effet de réduction de la navbar lors du scroll
-            window.addEventListener('scroll', function() {
-                const navbar = document.getElementById('mainNav');
-                
-                if (window.scrollY > 50) {
-                    navbar.classList.add('scrolled');
-                } else {
-                    navbar.classList.remove('scrolled');
-                }
-            });
-
-            // Gestion du lien actif
-            document.addEventListener('DOMContentLoaded', function() {
-                const currentPage = window.location.pathname.split('/').pop();
-                const navLinks = document.querySelectorAll('.navbar-nav .nav-link');
-                
-                navLinks.forEach(link => {
-                    link.classList.remove('active');
-                    if (link.getAttribute('href') === currentPage) {
-                        link.classList.add('active');
-                    }
-                });
-            });
-        </script>
-        <script>
-let lastScrollTop = 0;
-const navbar = document.getElementById("mainNav");
-
-window.addEventListener("scroll", function () {
-  const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
-
-  if (scrollTop > lastScrollTop && scrollTop > 100) {
-    // Scroll vers le bas → cacher la navbar
-    navbar.style.top = "-80px";
-  } else {
-    // Scroll vers le haut → montrer la navbar
-    navbar.style.top = "0";
-  }
-
-  lastScrollTop = scrollTop;
-});
-</script>
-<div id="popup-message">
-    <p>
-        La présentation de ce projet sera bientôt disponible.<br>
-        Vous pouvez retrouver le script de traitement et d'expoloitation des données sur mon 
-        <a href="https://github.com/zack-madiba" target="_blank">github</a>.
-    </p>
-    <button onclick="closePopup()">Fermer</button>
+<section class="page-hero reveal">
+<p class="eyebrow">Preuves techniques</p>
+<h1>Projets</h1>
+<p>Tous mes projets personnels, présentés simplement : ce que j'ai cherché à comprendre, les outils utilisés et l'état d'avancement. Aucune donnée sensible exposée.</p>
+<div class="actions"><a class="btn" href="https://github.com/zack-madiba" target="_blank" rel="noopener">Voir mon GitHub</a><a class="btn secondaire" href="../assets/CV-Francois-Okolo.pdf" download>Télécharger mon CV</a></div>
+</section>
+<div class="filtres" role="group" aria-label="Filtrer les projets">
+<button class="filtre actif" type="button" data-filter="tous">Tous les projets</button>
+<button class="filtre" type="button" data-filter="analyse">Analyse et tableaux de bord</button>
+<button class="filtre" type="button" data-filter="qualite">Qualité et conformité</button>
+<button class="filtre" type="button" data-filter="environnement">Environnement et société</button>
+<button class="filtre" type="button" data-filter="application">Applications</button>
+<button class="filtre" type="button" data-filter="technique">Technique</button>
 </div>
+<p class="resultat-filtre" aria-live="polite"></p>
+<div class="grille projets-grille"><article class="carte projet reveal" data-category="analyse">
+<div class="projet-haut"><span class="statut">Projet détaillé</span></div>
+<h2>Relations startups et investisseurs</h2><p>Analyse des relations entre 49 startups et 1 761 investisseurs : collecte, nettoyage, modélisation et tableaux de bord pour repérer les mises en relation pertinentes et les goulots d'étranglement.</p><div class="badges"><span class="badge clair">Python</span><span class="badge clair">SQLite</span><span class="badge clair">ETL</span><span class="badge clair">Power BI</span></div>
+<div class="actions projet-actions"><a class="btn petit" href="match.html">Voir le projet</a><a class="btn petit secondaire sombre" href="https://github.com/zack-madiba/match-startup-investisseur" target="_blank" rel="noopener">Code sur GitHub</a></div></article><article class="carte projet reveal" data-category="analyse">
+<div class="projet-haut"><span class="statut">Projet détaillé</span></div>
+<h2>Ventes d'un distributeur de café</h2><p>Chargement et nettoyage de données de ventes, indicateurs de suivi, analyses par période et par produit, recommandations présentées de façon lisible.</p><div class="badges"><span class="badge clair">PostgreSQL</span><span class="badge clair">Python</span><span class="badge clair">ETL</span><span class="badge clair">Power BI</span></div>
+<div class="actions projet-actions"><a class="btn petit" href="café.html">Voir le projet</a><a class="btn petit secondaire sombre" href="https://github.com/zack-madiba/distributeur-de-caf-" target="_blank" rel="noopener">Code sur GitHub</a></div></article><article class="carte projet reveal" data-category="environnement">
+<div class="projet-haut"><span class="statut">Dépôt disponible</span></div>
+<h2>Pollution dans le Sud de la France</h2><p>Projet d'analyse consacré à la pollution atmosphérique dans le Sud de la France, conservé dans mon dépôt GitHub.</p><div class="badges"><span class="badge clair">Jupyter Notebook</span><span class="badge clair">Analyse de données</span></div>
+<div class="actions projet-actions"><a class="btn petit secondaire sombre" href="https://github.com/zack-madiba/pollution" target="_blank" rel="noopener">Code sur GitHub</a></div></article><article class="carte projet reveal" data-category="qualite">
+<div class="projet-haut"><span class="statut">En préparation</span></div>
+<h2>Suivi des non-conformités dans les études cliniques</h2><p>Projet autour du suivi des non-conformités dans les études cliniques, à la croisée de la qualité, de la traçabilité et des outils numériques.</p><div class="badges"><span class="badge clair">Python</span><span class="badge clair">Suivi qualité</span></div>
+<div class="actions projet-actions"><a class="btn petit secondaire sombre" href="https://github.com/zack-madiba/NCR" target="_blank" rel="noopener">Code sur GitHub</a></div></article><article class="carte projet reveal" data-category="analyse">
+<div class="projet-haut"><span class="statut">Dépôt disponible</span></div>
+<h2>Analyse des offres d'emploi data</h2><p>Exploration d'offres d'emploi liées aux métiers de la donnée pour observer les compétences et les intitulés demandés.</p><div class="badges"><span class="badge clair">Jupyter Notebook</span><span class="badge clair">Analyse de données</span></div>
+<div class="actions projet-actions"><a class="btn petit secondaire sombre" href="https://github.com/zack-madiba/DATA_JOB" target="_blank" rel="noopener">Code sur GitHub</a></div></article><article class="carte projet reveal" data-category="technique">
+<div class="projet-haut"><span class="statut">En préparation</span></div>
+<h2>Pipeline de données en continu</h2><p>Projet de pipeline de données en continu, pensé pour collecter, transformer et suivre des flux de données au fil de l'eau.</p><div class="badges"><span class="badge clair">Pipeline de données</span><span class="badge clair">Traitement en continu</span></div>
+<div class="actions projet-actions"><span class="btn petit desactive" aria-disabled="true">Présentation à venir</span></div></article><article class="carte projet reveal" data-category="environnement">
+<div class="projet-haut"><span class="statut">Dépôt disponible</span></div>
+<h2>Progression de la vaccination Covid dans le monde</h2><p>Suivi visuel de la progression de la vaccination contre le Covid-19 dans le monde, à partir de données publiques.</p><div class="badges"><span class="badge clair">Jupyter Notebook</span><span class="badge clair">Visualisation</span></div>
+<div class="actions projet-actions"><a class="btn petit secondaire sombre" href="https://github.com/zack-madiba/Covid_19_word" target="_blank" rel="noopener">Code sur GitHub</a></div></article><article class="carte projet reveal" data-category="qualite">
+<div class="projet-haut"><span class="statut">Dépôt disponible</span></div>
+<h2>Tests de qualité de données</h2><p>Expérimentations de contrôles de qualité sur des jeux de données, pour détecter les incohérences avant leur exploitation.</p><div class="badges"><span class="badge clair">Jupyter Notebook</span><span class="badge clair">Great Expectations</span><span class="badge clair">Qualité de données</span></div>
+<div class="actions projet-actions"><a class="btn petit secondaire sombre" href="https://github.com/zack-madiba/great_expectation_test" target="_blank" rel="noopener">Code sur GitHub</a></div></article><article class="carte projet reveal" data-category="application">
+<div class="projet-haut"><span class="statut">Dépôt privé</span></div>
+<h2>Application web Adyma</h2><p>Application web de suivi des bénéficiaires Adyma. Le dépôt est privé, je présente donc le principe sans exposer le code ni les données.</p><div class="badges"><span class="badge clair">Python</span><span class="badge clair">Application web</span></div>
+<div class="actions projet-actions"><span class="btn petit desactive" aria-disabled="true">Présentation à venir</span></div></article></div>
 
-<style>
-/* Style du popup */
-#popup-message {
-    display: none;
-    position: fixed;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%) scale(0.8);
-    background: white;
-    color: black;
-    padding: 20px;
-    border-radius: 10px;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
-    z-index: 1000;
-    animation: fadeIn 0.3s ease-out forwards;
-}
-
-/* Animation d'apparition */
-@keyframes fadeIn {
-    from { opacity: 0; transform: translate(-50%, -50%) scale(0.8); }
-    to { opacity: 1; transform: translate(-50%, -50%) scale(1); }
-}
-
-/* Fond semi-transparent derrière le popup */
-body::after {
-    content: "";
-    display: none;
-    position: fixed;
-    top: 0; left: 0;
-    width: 100%; height: 100%;
-    background: rgba(0,0,0,0.4);
-    z-index: 999;
-}
-body.popup-active::after {
-    display: block;
-}
-
-#popup-message button {
-    margin-top: 10px;
-    padding: 8px 15px;
-    border: none;
-    background: #007BFF;
-    color: white;
-    border-radius: 5px;
-    cursor: pointer;
-}
-#popup-message button:hover {
-    background: #0056b3;
-}
-</style>
-
-<script>
-function showComingSoonMessage() {
-    document.getElementById('popup-message').style.display = 'block';
-    document.body.classList.add('popup-active');
-}
-
-function closePopup() {
-    document.getElementById('popup-message').style.display = 'none';
-    document.body.classList.remove('popup-active');
-}
-</script>
+</main>
+<footer><div class="footer-in">
+<span>François Okolo, Montpellier, France</span>
+<div class="footer-liens">
+<a href="https://www.linkedin.com/in/françois-okolo-b53b76397" target="_blank" rel="noopener">LinkedIn</a>
+<a href="https://github.com/zack-madiba" target="_blank" rel="noopener">GitHub</a>
+<a href="mailto:ofralsesse@gmail.com">ofralsesse@gmail.com</a>
+<a href="https://wa.me/33636087016" target="_blank" rel="noopener">WhatsApp</a>
+<a href="../assets/CV-Francois-Okolo.pdf" download>CV en PDF</a>
+</div>
+</div></footer>
+<button id="retourHaut" class="retour-haut" type="button" aria-label="Retour en haut">↑</button>
+<script src="../js/moderne.js" defer></script>
 </body>
-  <footer style="background-color: #212529; color: white; text-align: center; padding: 2rem 1rem; margin-top: 5rem;">
-    <div class="container">
-        <p style="margin-bottom: 1rem;">© 2025 François OKOLO – Tous droits réservés</p>
-        <div class="social-icons" style="display: flex; justify-content: center; gap: 1.5rem;">
-            <a class="social-icon" href="https://www.linkedin.com/in/fran%C3%A7ois-okolo-508318186/" target="_blank" style="color: white; font-size: 1.6rem; text-decoration: none;">
-                <i class="fab fa-linkedin-in"></i>
-            </a>
-            <a class="social-icon" href="https://github.com/zack-madiba" target="_blank" style="color: white; font-size: 1.6rem; text-decoration: none;">
-                <i class="fab fa-github"></i>
-            </a>
-            <a class="social-icon" href="mailto:ofralsesse@gmail.com"
-               onclick="window.open('https://mail.google.com/mail/?view=cm&fs=1&to=ofralsesse@gmail.com&su=Contact%20depuis%20le%20portfolio&body=Bonjour%20François%2C%0AJe%20souhaite%20en%20savoir%20plus%20sur%20votre%20profil', '_blank'); return false;"
-               target="_blank"
-               title="ofralsesse@gmail.com"
-               style="color: white; font-size: 1.6rem; text-decoration: none;">
-                <i class="fas fa-envelope"></i>
-            </a>
-            <a class="social-icon" href="https://wa.me/33636087016" target="_blank" style="color: white; font-size: 1.6rem; text-decoration: none;">
-                <i class="fab fa-whatsapp"></i>
-            </a>
-            <a class="social-icon" href="https://www.facebook.com/profile.php?id=100008535361432&locale=fr_FR" target="_blank" style="color: white; font-size: 1.6rem; text-decoration: none;">
-                <i class="fab fa-facebook-f"></i>
-            </a>
-        </div>
-    </div>
-
-    <!-- CSS dynamique intégré -->
-    <style>
-        footer .social-icon {
-            transition: transform 0.3s ease, color 0.3s ease;
-        }
-
-        footer .social-icon:hover {
-            color: #ffc107 !important;
-            transform: scale(1.3);
-        }
-    </style>
-</footer>
 </html>

@@ -1,46 +1,27 @@
-# François OKOLO
+# François Okolo
 
-**Data Engineer en alternance**
+**Technicien IT/OT, assistance technique et utilisateurs N2, connectivité d'équipements de laboratoire iLab, supervision d'infrastructure**
 
-* [Ce portfolio](https://zack-madiba.github.io/Portfolio/) met en avant mon parcours, mes compétences et mes projets dans le domaine de la data. Actuellement en formation Bac+5, je suis à la recherche d'une entreprise partenaire où je pourrai appliquer et approfondir mes connaissances en exploitation des données.*
+Portfolio : https://zack-madiba.github.io/Portfolio/
 
-## Formation
+Basé à Montpellier, j'accompagne les utilisateurs du diagnostic d'un incident jusqu'à sa résolution, documentation comprise. J'interviens sur des équipements connectés et des environnements réglementés, comme sur des applications métiers et des environnements SaaS.
 
-**Data Engineer (Bac+5)** - Simplon.co
-Formation à distance
-Contact référent : Christelle MORELLO ([emorello@simplon.co](mailto:emorello@simplon.co))
+## Chiffres preuves
 
-**DUT Development Data** - Simplon
-Grenoble, France
+- Plus de 500 utilisateurs iLab accompagnés en support N2
+- Parc de plus de 1 500 équipements de laboratoire connectés
+- Environ 7 anomalies résolues par jour sur Simax
+- Premier retour SLA sous 2 heures en supervision
 
-**Master en gestion des ressources humaines - Qualité de vie au travail**
-Institut Supérieur de Technologie Avancée et de Gestion
-Yaoundé, Cameroun
+## Compétences principales
 
-**Licence en droit des affaires**
-Université de Yaoundé 2 Soa
-Yaoundé, Cameroun
+- Laboratoire : iLab, GxP QI/QO, Moxa, TCP/IP, RS232, Jira Xray
+- Support N2 : ServiceNow, Jira, Zendesk, SLA, escalade documentée
+- Systèmes et réseaux : Windows, Linux, Active Directory, DNS, DHCP, vSphere, AppDynamics
+- Appui technique : Python, SQL, Excel, Power BI
 
-## Expérience Professionnelle
+## Contact
 
-**Technicien support** - Nout SAS
-Montpellier, France
-
-**Analyste d'exploitation** - SEA-TPI
-Montpellier, France
-
-**Technicien support applicatif** - Diabeloop
-Grenoble, France
-
-**Stagiaire Data Engineer junior** - Applied Materials France SARL
-Grenoble, France
-
-## Projets Data
-
-**Plateforme Adyma :** Développement d'une application web sous Django avec une base de données SQL.
-
-**Tableau de bord Big Data :** Réalisation d'un projet de web-scraping et d'analyse des données liées à l'emploi dans le secteur de la data.
-
-**Analyse des relations Startups et Investisseurs :** Création d'un pipeline ETL (Google Sheets > Python, SQLite) avec visualisation des données via Power BI.
-
-Je vous invite à explorer les différentes pages de [Ce portfolio](https://zack-madiba.github.io/Portfolio/) pour en apprendre davantage sur mes compétences et mon savoir-être. Je reste à votre disposition pour discuter de mes projets, qu'ils soient passés, en cours ou futurs, ainsi que des opportunités professionnelles qui pourraient se présenter.
+- LinkedIn : https://www.linkedin.com/in/françois-okolo-b53b76397
+- E-mail : ofralsesse@gmail.com
+- GitHub : https://github.com/zack-madiba

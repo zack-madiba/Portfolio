@@ -93,3 +93,15 @@ footer a{color:#5eead4;font-weight:700}.footer-liens{margin-left:auto;display:fl
 .galerie figcaption{color:var(--gris);font-size:.95rem;margin-top:10px;text-align:center}
 @media(max-width:820px){.galerie{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.galerie figure{transition:none}}
+
+/* Journal de projet, étapes et contexte des captures */
+.journal-etape{margin:30px 0}
+.journal-entete{display:flex;gap:16px;align-items:flex-start;margin-bottom:6px}
+.journal-numero{flex:0 0 auto;width:42px;height:42px;border-radius:50%;background:var(--nuit);color:#5eead4;font-weight:900;font-size:1.15rem;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 20px rgba(11,42,68,.18)}
+.journal-entete h2{color:var(--nuit);margin:4px 0 4px;font-size:1.4rem}
+.journal-entete p{color:var(--gris);margin:0;max-width:860px}
+.journal-etape .galerie{margin-top:14px}
+.galerie figcaption{text-align:left;line-height:1.5}
+.galerie figcaption strong{color:var(--nuit)}
+.journal-conclusion{margin-top:34px}
+@media(max-width:820px){.journal-entete{gap:12px}.journal-numero{width:36px;height:36px}}

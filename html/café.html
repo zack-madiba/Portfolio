@@ -10,12 +10,12 @@
 <body>
 <header class="topbar"><div class="topbar-in">
 <a class="brand" href="../index.html"><img src="../assets/img/photo.svg" alt="Photo de François Okolo"><span>François Okolo<small>Technicien IT/OT, Montpellier</small></span></a>
-<nav><a href="../index.html">Accueil</a><a href="parcours.html">Parcours</a><a href="competences.html">Compétences</a><a href="acceuil.html" class=actif>Projets</a><a href="hobbies.html">Centres d'intérêt</a></nav>
+<nav><a href="../index.html">Accueil</a><a href="parcours.html">Parcours</a><a href="acceuil.html" class=actif>Projets</a><a href="hobbies.html">Centres d'intérêt</a></nav>
 </div><div class="progress" aria-hidden="true"><span id="progressBar"></span></div></header>
 <main class="wrap">
 
 <h1 class="section-titre">Ventes d'un distributeur de café</h1>
-<p class="section-sous">Projet personnel, avec les captures des analyses.</p>
+<p class="section-sous">Projet personnel, raconté comme un journal, des transactions brutes aux recommandations.</p>
 <section class="carte reveal">
 <h2>Objectif</h2>
 <p>Analyser les ventes d'un distributeur de café pour suivre l'activité, comparer les produits et dégager des recommandations simples.</p>
@@ -26,17 +26,39 @@
 <div class="actions"><a class="btn petit" href="https://github.com/zack-madiba/distributeur-de-caf-" target="_blank" rel="noopener">Voir le code sur GitHub</a><a class="btn petit secondaire sombre" href="acceuil.html">Retour aux projets</a></div>
 </section>
 
-<h2 class="section-titre">Captures du projet</h2>
-<p class="section-sous">Cliquez sur une capture pour la voir en plein écran.</p>
+<h2 class="section-titre">Journal du projet</h2>
+<p class="section-sous">Le projet raconté étape par étape. Cliquez sur une capture pour la voir en plein écran.</p>
+<section class="journal-etape reveal">
+<div class="journal-entete"><span class="journal-numero">1</span><div><h2>Contexte et objectif</h2><p>Analyser les ventes d’un distributeur de café pour suivre l’activité, comparer les produits et dégager des recommandations simples. Le journal suit le travail, de la donnée de transaction à la lecture des résultats.</p></div></div>
 <div class="galerie">
-<figure class="large"><a href="../assets/img/workflow_caf%C3%A9.svg" target="_blank" rel="noopener"><img src="../assets/img/workflow_caf%C3%A9.svg" alt="Flux de données du projet café" loading="lazy"></a><figcaption>Flux de données du projet café</figcaption></figure>
-<figure><a href="../assets/img/shema_bdd_caf%C3%A9.svg" target="_blank" rel="noopener"><img src="../assets/img/shema_bdd_caf%C3%A9.svg" alt="Schéma de la base de données des ventes" loading="lazy"></a><figcaption>Schéma de la base de données des ventes</figcaption></figure>
-<figure><a href="../assets/img/recette%20globale%20par%20categorie_caf%C3%A9.svg" target="_blank" rel="noopener"><img src="../assets/img/recette%20globale%20par%20categorie_caf%C3%A9.svg" alt="Recette par catégorie de produit" loading="lazy"></a><figcaption>Recette par catégorie de produit</figcaption></figure>
-<figure><a href="../assets/img/recette%20par%20categorie%20et%20par%20moi_caf%C3%A9.svg" target="_blank" rel="noopener"><img src="../assets/img/recette%20par%20categorie%20et%20par%20moi_caf%C3%A9.svg" alt="Recette par catégorie et par mois, premier aperçu" loading="lazy"></a><figcaption>Recette par catégorie et par mois, premier aperçu</figcaption></figure>
-<figure><a href="../assets/img/recette%20par%20categorie%20et%20par%20mois_caf%C3%A9.svg" target="_blank" rel="noopener"><img src="../assets/img/recette%20par%20categorie%20et%20par%20mois_caf%C3%A9.svg" alt="Recette par catégorie et par mois, second aperçu" loading="lazy"></a><figcaption>Recette par catégorie et par mois, second aperçu</figcaption></figure>
-<figure><a href="../assets/img/vente%20par%20saison_quartier_caf%C3%A9.svg" target="_blank" rel="noopener"><img src="../assets/img/vente%20par%20saison_quartier_caf%C3%A9.svg" alt="Ventes par saison et par quartier" loading="lazy"></a><figcaption>Ventes par saison et par quartier</figcaption></figure>
-<figure class="large"><a href="../assets/img/ventes%20par%20heures%20des%20jours%20de%20la%20semaine_caf%C3%A9png.svg" target="_blank" rel="noopener"><img src="../assets/img/ventes%20par%20heures%20des%20jours%20de%20la%20semaine_caf%C3%A9png.svg" alt="Ventes par heure et par jour de la semaine" loading="lazy"></a><figcaption>Ventes par heure et par jour de la semaine</figcaption></figure>
+<figure class="large"><a href="../assets/img/workflow_caf%C3%A9.svg" target="_blank" rel="noopener"><img src="../assets/img/workflow_caf%C3%A9.svg" alt="Flux de données du projet café" loading="lazy"></a><figcaption><strong>Le fil du projet. </strong>Le chemin des données, du chargement des transactions jusqu’aux analyses. Cette vue d’ensemble cadre les étapes qui suivent.</figcaption></figure>
 </div>
+</section>
+<section class="journal-etape reveal">
+<div class="journal-entete"><span class="journal-numero">2</span><div><h2>Collecte et préparation des données</h2><p>Les transactions sont chargées puis nettoyées en Python : formats de dates et de montants harmonisés, lignes incohérentes écartées, pour partir sur une base saine.</p></div></div>
+</section>
+<section class="journal-etape reveal">
+<div class="journal-entete"><span class="journal-numero">3</span><div><h2>Modélisation</h2><p>Les données propres sont organisées dans PostgreSQL. Le modèle sépare produits, catégories et ventes, ce qui permet d’interroger l’activité par période, par catégorie et par produit.</p></div></div>
+<div class="galerie">
+<figure><a href="../assets/img/shema_bdd_caf%C3%A9.svg" target="_blank" rel="noopener"><img src="../assets/img/shema_bdd_caf%C3%A9.svg" alt="Schéma de la base de données des ventes" loading="lazy"></a><figcaption><strong>Le schéma de la base. </strong>Les tables des ventes et leurs relations. C’est cette structure qui rend possibles les regroupements par catégorie, par mois et par créneau horaire.</figcaption></figure>
+</div>
+</section>
+<section class="journal-etape reveal">
+<div class="journal-entete"><span class="journal-numero">4</span><div><h2>Analyse par catégorie</h2><p>Première lecture : quelles familles de produits portent la recette, et comment elles évoluent dans le temps.</p></div></div>
+<div class="galerie">
+<figure><a href="../assets/img/recette%20globale%20par%20categorie_caf%C3%A9.svg" target="_blank" rel="noopener"><img src="../assets/img/recette%20globale%20par%20categorie_caf%C3%A9.svg" alt="Recette par catégorie de produit" loading="lazy"></a><figcaption><strong>Recette par catégorie. </strong>La recette globale de chaque catégorie de produit. Cette vue identifie les familles qui font le chiffre d’affaires et celles qui restent marginales.</figcaption></figure>
+<figure><a href="../assets/img/recette%20par%20categorie%20et%20par%20moi_caf%C3%A9.svg" target="_blank" rel="noopener"><img src="../assets/img/recette%20par%20categorie%20et%20par%20moi_caf%C3%A9.svg" alt="Recette par catégorie et par mois, premier aperçu" loading="lazy"></a><figcaption><strong>Recette par catégorie et par mois. </strong>L’évolution mensuelle de la recette, catégorie par catégorie. Elle révèle les saisonnalités et les baisses à expliquer.</figcaption></figure>
+<figure><a href="../assets/img/recette%20par%20categorie%20et%20par%20mois_caf%C3%A9.svg" target="_blank" rel="noopener"><img src="../assets/img/recette%20par%20categorie%20et%20par%20mois_caf%C3%A9.svg" alt="Recette par catégorie et par mois, second aperçu" loading="lazy"></a><figcaption><strong>Second aperçu mensuel. </strong>Le même croisement sous un autre angle de lecture. La comparaison des deux vues sécurise l’interprétation avant les recommandations.</figcaption></figure>
+</div>
+</section>
+<section class="journal-etape reveal">
+<div class="journal-entete"><span class="journal-numero">5</span><div><h2>Analyse par saison, quartier et horaire</h2><p>Deuxième lecture : quand et où le distributeur vend le mieux, pour ajuster l’offre et les réassorts.</p></div></div>
+<div class="galerie">
+<figure><a href="../assets/img/vente%20par%20saison_quartier_caf%C3%A9.svg" target="_blank" rel="noopener"><img src="../assets/img/vente%20par%20saison_quartier_caf%C3%A9.svg" alt="Ventes par saison et par quartier" loading="lazy"></a><figcaption><strong>Saison et quartier. </strong>Les ventes croisées par saison et par quartier. Cette vue montre que le lieu et la période pèsent autant que le produit dans les résultats.</figcaption></figure>
+<figure class="large"><a href="../assets/img/ventes%20par%20heures%20des%20jours%20de%20la%20semaine_caf%C3%A9png.svg" target="_blank" rel="noopener"><img src="../assets/img/ventes%20par%20heures%20des%20jours%20de%20la%20semaine_caf%C3%A9png.svg" alt="Ventes par heure et par jour de la semaine" loading="lazy"></a><figcaption><strong>Rythme de la semaine. </strong>Les ventes par heure et par jour de la semaine, en carte de chaleur. Les créneaux chauds y sautent aux yeux : c’est là que le distributeur doit être plein et fonctionnel.</figcaption></figure>
+</div>
+</section>
+<section class="carte reveal journal-conclusion"><h2>Ce que le projet démontre</h2><p>De la transaction brute à la recommandation : chargement et nettoyage, modélisation PostgreSQL, requêtes d’analyse et lecture par catégorie, saison, quartier et horaire. Le projet montre comment des données d’exploitation deviennent des décisions simples, quoi réassortir, quand et où.</p></section>
 
 </main>
 <footer><div class="footer-in">

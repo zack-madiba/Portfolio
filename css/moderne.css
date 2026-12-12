@@ -105,3 +105,16 @@ footer a{color:#5eead4;font-weight:700}.footer-liens{margin-left:auto;display:fl
 .galerie figcaption strong{color:var(--nuit)}
 .journal-conclusion{margin-top:34px}
 @media(max-width:820px){.journal-entete{gap:12px}.journal-numero{width:36px;height:36px}}
+
+/* Cartes projets, accents de couleur dans l'harmonie bleu nuit et turquoise */
+.projet{border-top:5px solid var(--turq)}
+.projet.accent-1{border-top-color:#14b8a6}.projet.accent-1 .statut{background:#ccfbf1;color:#115e59}
+.projet.accent-2{border-top-color:#0e7490}.projet.accent-2 .statut{background:#cffafe;color:#155e75}
+.projet.accent-3{border-top-color:#0284c7}.projet.accent-3 .statut{background:#e0f2fe;color:#075985}
+.projet.accent-4{border-top-color:#0f766e}.projet.accent-4 .statut{background:#ccfbf1;color:#115e59}
+.projet.accent-5{border-top-color:#2563eb}.projet.accent-5 .statut{background:#dbeafe;color:#1e40af}
+.projet.accent-6{border-top-color:#0891b2}.projet.accent-6 .statut{background:#cffafe;color:#155e75}
+.projet.accent-7{border-top-color:#0d9488}.projet.accent-7 .statut{background:#ccfbf1;color:#115e59}
+.projet.accent-8{border-top-color:#0369a1}.projet.accent-8 .statut{background:#e0f2fe;color:#075985}
+.projet.accent-9{border-top-color:#115e59}.projet.accent-9 .statut{background:#d1fae5;color:#065f46}
+.retour-haut{width:auto;padding:0 16px;border-radius:999px;font-size:.92rem}

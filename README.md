@@ -2,7 +2,7 @@
 
 **Technicien IT/OT, assistance technique et utilisateurs N2, connectivité d'équipements de laboratoire iLab, supervision d'infrastructure**
 
-Portfolio : https://zack-madiba.github.io/Portfolio/
+Portfolio : [Voir mon portfolio](https://zack-madiba.github.io/Portfolio/)
 
 Basé à Montpellier, j'accompagne les utilisateurs du diagnostic d'un incident jusqu'à sa résolution, documentation comprise. J'interviens sur des équipements connectés et des environnements réglementés, comme sur des applications métiers et des environnements SaaS.
 

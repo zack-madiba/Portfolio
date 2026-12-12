@@ -82,3 +82,14 @@ footer a{color:#5eead4;font-weight:700}.footer-liens{margin-left:auto;display:fl
 .hero-photo{margin:0}
 .hero-photo img{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:38px;border:3px solid rgba(45,212,191,.75);box-shadow:0 22px 44px rgba(2,20,34,.38)}
 @media(max-width:820px){.hero-accueil{grid-template-columns:1fr;gap:26px}.hero-photo{order:-1;width:min(260px,78vw);margin:auto}.hero-photo img{border-radius:32px}}
+
+/* Galeries de captures des projets */
+.galerie{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:18px}
+.galerie figure{margin:0;background:var(--carte);border:1px solid var(--bord);border-radius:22px;padding:16px;box-shadow:0 8px 24px rgba(11,42,68,.06);transition:transform .25s ease,box-shadow .25s ease}
+.galerie figure:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(11,42,68,.13)}
+.galerie figure.large{grid-column:1/-1}
+.galerie a{display:block}
+.galerie img{display:block;max-width:100%;height:auto;margin:auto;border-radius:12px}
+.galerie figcaption{color:var(--gris);font-size:.95rem;margin-top:10px;text-align:center}
+@media(max-width:820px){.galerie{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.galerie figure{transition:none}}

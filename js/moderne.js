@@ -19,20 +19,34 @@ document.addEventListener('DOMContentLoaded', () => {
     const zone = groupe.parentElement;
     const elements = zone.querySelectorAll('[data-category]');
     const resultat = zone.querySelector('.resultat-filtre');
+    const frise = zone.querySelector('.timeline');
     const appliquer = (filtre) => {
       let visibles = 0;
       elements.forEach((el) => {
-        const montrer = filtre === 'tous' || el.dataset.category === filtre;
+        const montrer = filtre === 'competences'
+          ? el.dataset.category === 'competences'
+          : el.dataset.category !== 'competences' && (filtre === 'tous' || el.dataset.category === filtre);
         el.classList.toggle('masque', !montrer);
-        if (montrer) { visibles += 1; el.classList.add('visible'); }
+        if (montrer) {
+          if (el.dataset.category !== 'competences') visibles += 1;
+          el.classList.add('visible');
+          el.querySelectorAll('.reveal').forEach((enfant) => enfant.classList.add('visible'));
+        }
       });
-      if (resultat) resultat.textContent = visibles + (visibles > 1 ? ' éléments affichés' : ' élément affiché');
+      if (frise) frise.classList.toggle('masque', filtre === 'competences');
+      if (resultat) {
+        resultat.textContent = filtre === 'competences'
+          ? 'Compétences affichées'
+          : visibles + (visibles > 1 ? ' éléments affichés' : ' élément affiché');
+      }
     };
     boutons.forEach((bouton) => bouton.addEventListener('click', () => {
       boutons.forEach((b) => b.classList.toggle('actif', b === bouton));
       appliquer(bouton.dataset.filter);
     }));
-    appliquer('tous');
+    const filtreInitial = window.location.hash === '#competences' ? 'competences' : 'tous';
+    boutons.forEach((b) => b.classList.toggle('actif', b.dataset.filter === filtreInitial));
+    appliquer(filtreInitial);
   });
 
   const retour = document.getElementById('retourHaut');

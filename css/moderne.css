@@ -118,3 +118,7 @@ footer a{color:#5eead4;font-weight:700}.footer-liens{margin-left:auto;display:fl
 .projet.accent-8{border-top-color:#0369a1}.projet.accent-8 .statut{background:#e0f2fe;color:#075985}
 .projet.accent-9{border-top-color:#115e59}.projet.accent-9 .statut{background:#d1fae5;color:#065f46}
 .retour-haut{width:auto;padding:0 16px;border-radius:999px;font-size:.92rem}
+
+/* Compétences en sous-menu de la page Parcours */
+.competences-parcours{margin:10px 0 6px;scroll-margin-top:92px}
+.competences-parcours .section-titre{margin-top:18px}

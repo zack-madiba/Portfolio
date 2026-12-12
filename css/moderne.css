@@ -15,9 +15,9 @@ nav{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}nav a{color:#e6f2f8;pad
 .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
 .btn{display:inline-block;background:var(--turq);color:#042f2e;font-weight:800;padding:12px 20px;border-radius:999px}.btn:hover{text-decoration:none;filter:brightness(1.06)}
 .btn.secondaire{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.45)}
-.chiffres{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:22px 0}
-.chiffre{background:var(--carte);border-top:5px solid var(--turq);border-radius:20px;padding:20px;text-align:center;box-shadow:0 8px 24px rgba(11,42,68,.08)}
-.chiffre b{display:block;font-size:1.9rem;color:var(--nuit)}.chiffre span{color:var(--gris);font-size:.95rem}
+.chiffres{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0}
+.chiffre{background:var(--carte);border-top:3px solid var(--turq);border-radius:14px;padding:11px 12px;text-align:center;box-shadow:0 3px 10px rgba(11,42,68,.05)}
+.chiffre b{display:block;font-size:1.18rem;color:var(--nuit)}.chiffre span{color:var(--gris);font-size:.86rem}
 .grille{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:18px}
 .grille3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
 .carte{background:var(--carte);border:1px solid var(--bord);border-radius:22px;padding:24px;box-shadow:0 8px 24px rgba(11,42,68,.06)}

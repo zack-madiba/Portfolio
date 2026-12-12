@@ -8,8 +8,8 @@ Basé à Montpellier, j'accompagne les utilisateurs du diagnostic d'un incident 
 
 ## Chiffres preuves
 
-- Plus de 500 utilisateurs iLab accompagnés en support N2
-- Parc de plus de 1 500 équipements de laboratoire connectés
+- Plus de 200 utilisateurs iLab accompagnés en support N2
+- Parc de plus de 500 équipements de laboratoire connectés
 - Environ 7 anomalies résolues par jour sur Simax
 - Premier retour SLA sous 2 heures en supervision
 

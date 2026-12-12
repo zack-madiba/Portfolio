@@ -14,30 +14,6 @@ document.addEventListener('DOMContentLoaded', () => {
     else observateur.observe(el);
   });
 
-  const formater = (n) => n.toLocaleString('fr-FR');
-  const animer = (el) => {
-    const cible = Number(el.dataset.cible || 0);
-    const prefixe = el.dataset.prefixe || '';
-    if (reduire) { el.textContent = prefixe + formater(cible); return; }
-    const debut = performance.now(); const duree = 900;
-    const pas = (maintenant) => {
-      const avance = Math.min((maintenant - debut) / duree, 1);
-      const doux = 1 - Math.pow(1 - avance, 3);
-      el.textContent = prefixe + formater(Math.round(cible * doux));
-      if (avance < 1) requestAnimationFrame(pas);
-    };
-    requestAnimationFrame(pas);
-  };
-  const compteurs = document.querySelectorAll('.compteur');
-  if ('IntersectionObserver' in window && !reduire) {
-    const obsCompteurs = new IntersectionObserver((entrees) => {
-      entrees.forEach((entree) => {
-        if (entree.isIntersecting) { animer(entree.target); obsCompteurs.unobserve(entree.target); }
-      });
-    }, { threshold: 0.4 });
-    compteurs.forEach((el) => obsCompteurs.observe(el));
-  } else compteurs.forEach(animer);
-
   document.querySelectorAll('.filtres').forEach((groupe) => {
     const boutons = groupe.querySelectorAll('.filtre');
     const zone = groupe.parentElement;

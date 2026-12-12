@@ -8,10 +8,10 @@ Basé à Montpellier, j'accompagne les utilisateurs du diagnostic d'un incident 
 
 ## Chiffres preuves
 
-- Plus de 200 utilisateurs iLab accompagnés en support N2
-- Parc de plus de 500 équipements de laboratoire connectés et monitorés sur iLab
-- Environ 7 anomalies résolues par jour sur Simax
-- Premier retour SLA sous 2 heures en supervision
+- Support N2 de plus de 200 utilisateurs iLab, de la qualification à la résolution
+- Plus de 500 équipements de laboratoire connectés et monitorés sur iLab : supervision de la connexion, diagnostic et rétablissement en cas de panne de connectivité
+- Environ 7 anomalies applicatives résolues par jour sur Simax, ERP-CRM no-code
+- Premier retour client en moins de 2 heures, dans le respect des SLA
 
 ## Compétences principales
 
